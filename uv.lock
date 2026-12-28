@@ -1832,7 +1832,7 @@ wheels = [
 
 [[package]]
 name = "typer"
-version = "0.29.3"
+version = "0.30.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc" },
@@ -1841,9 +1841,9 @@ dependencies = [
     { name = "rich" },
     { name = "shellingham" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f4/8f/4583099c74623e04610d9df01ff58a9217935e88fdbd4b14167ebe99c134/typer-0.29.3.tar.gz", hash = "sha256:8189a53bb9684dc551e0b61e71904b323214884f2eb14bfe71aa859ae980d10a", size = 205982, upload-time = "2026-11-26T08:20:50.693Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/52/9f/df6b600715d9569bb96ff4e485d593afc4ea06b22dcd1deb7ff13ce371dd/typer-0.30.0.tar.gz", hash = "sha256:dd5c3eebc80950315244644a2234942f4fd468561d1b7e32ec42ac0d460031af", size = 212687, upload-time = "2026-12-26T11:53:41.077Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d9/43/a3e7ce867dc4fa852f4223ada99d29bc9ba5faf32496b63ec587cd10a0d7/typer-0.29.3-py3-none-any.whl", hash = "sha256:1fd37275046faecc86caa2e0e313978c10db71533fc0fe1a48f4e03a60efc23c", size = 121082, upload-time = "2026-11-26T08:20:49.527Z" },
+    { url = "https://files.pythonhosted.org/packages/5c/9d/fb70ae7b413bc9c8daafd0d4a6187abc1aa997834d8c86b83f294f907cfe/typer-0.30.0-py3-none-any.whl", hash = "sha256:10020d10bb8fba0bdd6509753e04f585e7e187984519e4d0d829b3e0cabf78d2", size = 124315, upload-time = "2026-12-26T11:53:39.744Z" },
 ]
 
 [[package]]
